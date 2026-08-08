@@ -1664,19 +1664,121 @@ nav.active .hamburger div:nth-child(3) {
     border-color: var(--primary-color);
 }
 
-.product-image {
+/* Product Image Carousel */
+.product-image-carousel {
+    position: relative;
     width: 100%;
     height: 200px;
-    object-fit: contain;
+    overflow: hidden;
+    background: linear-gradient(135deg, #f9f9f9, #ffffff);
     border-top-left-radius: var(--border-radius);
     border-top-right-radius: var(--border-radius);
-    padding: 15px;
-    transition: transform var(--transition-normal);
-    background: linear-gradient(135deg, #f9f9f9, #ffffff);
 }
 
-.product-card:hover .product-image {
-    transform: scale(1.1);
+.carousel-images {
+    position: relative;
+    width: 100%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.product-image {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    padding: 15px;
+    opacity: 0;
+    transition: opacity 0.5s ease-in-out;
+    pointer-events: none;
+}
+
+.product-image.active {
+    opacity: 1;
+    pointer-events: auto;
+}
+
+/* Carousel Navigation Buttons */
+.carousel-btn {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    background: rgba(44, 62, 80, 0.8);
+    color: white;
+    border: none;
+    width: 32px;
+    height: 32px;
+    border-radius: 50%;
+    font-size: 18px;
+    font-weight: 600;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 10;
+    transition: all 0.3s ease;
+    opacity: 0;
+    line-height: 1;
+    padding: 0;
+}
+
+.product-image-carousel:hover .carousel-btn {
+    opacity: 1;
+}
+
+.carousel-btn:hover {
+    background: rgba(44, 62, 80, 1);
+    transform: translateY(-50%) scale(1.15);
+}
+
+.carousel-btn.prev-img {
+    left: 8px;
+}
+
+.carousel-btn.next-img {
+    right: 8px;
+}
+
+/* Image Dots/Indicators */
+.image-dots {
+    position: absolute;
+    bottom: 10px;
+    left: 50%;
+    transform: translateX(-50%);
+    display: flex;
+    gap: 6px;
+    z-index: 10;
+    padding: 4px 8px;
+    background: rgba(255, 255, 255, 0.9);
+    border-radius: 12px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.image-dots .dot {
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background: rgba(44, 62, 80, 0.3);
+    border: none;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.image-dots .dot.active {
+    background: var(--primary-color);
+    width: 24px;
+    border-radius: 4px;
+}
+
+.image-dots .dot:hover {
+    background: rgba(44, 62, 80, 0.6);
+    transform: scale(1.2);
+}
+
+.product-card:hover .product-image.active {
+    transform: scale(1.05);
 }
 
 /* Title */
@@ -1930,8 +2032,28 @@ nav.active .hamburger div:nth-child(3) {
         width: 220px;
     }
 
-    .product-image {
+    .product-image-carousel {
         height: 160px;
+    }
+
+    .carousel-btn {
+        width: 28px;
+        height: 28px;
+        font-size: 16px;
+    }
+
+    .image-dots {
+        bottom: 6px;
+        padding: 3px 6px;
+    }
+
+    .image-dots .dot {
+        width: 6px;
+        height: 6px;
+    }
+
+    .image-dots .dot.active {
+        width: 18px;
     }
 
     .product-title {
@@ -1986,9 +2108,41 @@ nav.active .hamburger div:nth-child(3) {
         right: 5px;
     }
 
-    .product-image {
+    .product-image-carousel {
         height: 150px;
+    }
+
+    .product-image {
         padding: 10px;
+    }
+
+    .carousel-btn {
+        width: 26px;
+        height: 26px;
+        font-size: 14px;
+    }
+
+    .carousel-btn.prev-img {
+        left: 5px;
+    }
+
+    .carousel-btn.next-img {
+        right: 5px;
+    }
+
+    .image-dots {
+        bottom: 5px;
+        padding: 2px 5px;
+        gap: 4px;
+    }
+
+    .image-dots .dot {
+        width: 5px;
+        height: 5px;
+    }
+
+    .image-dots .dot.active {
+        width: 15px;
     }
 
     .product-title {
