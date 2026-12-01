@@ -2,17 +2,17 @@
 /* MODERN PROFESSIONAL COLOR SCHEME */
 /* ============================ */
 :root {
-    /* Primary Colors - Ocean Blue to Teal Gradient */
-    --primary-color: #0ea5e9;      /* Sky Blue - Fresh & Professional */
-    --secondary-color: #0891b2;    /* Cyan - Trust & Innovation */
-    --accent-color: #f59e0b;       /* Amber/Gold - Premium & Quality */
+    /* Primary Colors - Premium Industrial Palette (matches site-wide theme) */
+    --primary-color: #0E9C8E;      /* Deep Teal - Fresh & Professional */
+    --secondary-color: #1B2A4A;    /* Navy-Steel - Trust & Authority */
+    --accent-color: #FF7A3D;       /* Coral-Orange - Premium & Energy */
 
     /* Supporting Colors */
-    --dark-blue: #0c4a6e;          /* Deep Ocean Blue - Authority */
+    --dark-blue: #1B2A4A;          /* Navy-Steel - Authority */
     --purple: #8b5cf6;             /* Purple - Creative & Modern */
-    --orange: #f97316;             /* Vibrant Orange - Energy */
+    --orange: #FF7A3D;             /* Coral-Orange - Energy */
     --green: #10b981;              /* Success Green - Growth */
-    --pink: #ec4899;               /* Pink - Innovation */
+    --pink: #F5B400;               /* Gold - Innovation/Highlight */
 
     /* Neutral Colors */
     --light-bg: #f8fafc;
@@ -23,8 +23,8 @@
     /* Shadows with Glow Effects */
     --shadow-sm: 0 2px 8px rgba(0,0,0,0.1);
     --shadow-md: 0 4px 12px rgba(0,0,0,0.15);
-    --shadow-lg: 0 8px 30px rgba(14, 165, 233, 0.25);
-    --shadow-glow: 0 0 40px rgba(14, 165, 233, 0.4);
+    --shadow-lg: 0 8px 30px rgba(14, 156, 142, 0.25);
+    --shadow-glow: 0 0 40px rgba(14, 156, 142, 0.4);
 
     /* Transitions */
     --transition: 0.3s ease;
@@ -1212,11 +1212,11 @@ html, body {
 }
 
 .btn-call {
-  background: linear-gradient(135deg, var(--accent-color), #ff6b35);
+  background: linear-gradient(135deg, var(--accent-color), #F5B400);
 }
 
 .btn-mail {
-  background: linear-gradient(135deg, var(--primary-color), #16a085);
+  background: linear-gradient(135deg, var(--primary-color), #0b7a6f);
 }
 
 .btn-call:hover,
@@ -1427,7 +1427,7 @@ html, body {
 
 .factory-gallery-section {
   padding: 80px 20px;
-  background: linear-gradient(135deg, #e0f2fe 0%, #bae6fd 50%, #7dd3fc 100%);
+  background: linear-gradient(135deg, #e6f7f5 0%, #b8e6e0 50%, #7dd3c4 100%);
   position: relative;
   overflow: hidden;
 }
@@ -1439,7 +1439,7 @@ html, body {
   right: -10%;
   width: 600px;
   height: 600px;
-  background: radial-gradient(circle, rgba(14, 165, 233, 0.15), transparent);
+  background: radial-gradient(circle, rgba(14, 156, 142, 0.15), transparent);
   border-radius: 50%;
   animation: float 8s ease-in-out infinite;
 }
@@ -1451,7 +1451,7 @@ html, body {
   left: -10%;
   width: 500px;
   height: 500px;
-  background: radial-gradient(circle, rgba(245, 158, 11, 0.12), transparent);
+  background: radial-gradient(circle, rgba(255, 122, 61, 0.12), transparent);
   border-radius: 50%;
   animation: float 10s ease-in-out infinite reverse;
 }
@@ -1525,9 +1525,9 @@ html, body {
   left: 0;
   right: 0;
   background: linear-gradient(to top,
-    rgba(12, 74, 110, 0.95) 0%,
-    rgba(14, 165, 233, 0.92) 50%,
-    rgba(245, 158, 11, 0.88) 100%);
+    rgba(27, 42, 74, 0.95) 0%,
+    rgba(14, 156, 142, 0.92) 50%,
+    rgba(255, 122, 61, 0.88) 100%);
   padding: 25px;
   transform: translateY(100%);
   transition: transform 0.4s ease;
@@ -1554,8 +1554,8 @@ html, body {
 
 .factory-card:hover {
   transform: translateY(-10px);
-  box-shadow: 0 20px 50px rgba(14, 165, 233, 0.5),
-              0 0 30px rgba(245, 158, 11, 0.3);
+  box-shadow: 0 20px 50px rgba(14, 156, 142, 0.5),
+              0 0 30px rgba(255, 122, 61, 0.3);
 }
 
 /* Staggered Animation for Cards */
