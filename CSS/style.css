@@ -1732,12 +1732,16 @@ nav.active .hamburger div:nth-child(3) {
     display: inline-block;
     background: linear-gradient(135deg, var(--accent-color), var(--highlight-color));
     color: #fff;
-    font-size: clamp(12px, 2vw, 14px);
+    font-size: clamp(11px, 2vw, 14px);
     font-weight: 700;
     letter-spacing: 0.5px;
     padding: 6px 18px;
     border-radius: 50px;
     margin-bottom: 14px;
+    max-width: 92vw;
+    white-space: normal;
+    text-align: center;
+    line-height: 1.4;
     box-shadow: 0 4px 12px rgba(255, 122, 61, 0.35);
     animation: badgePulse 2.5s ease-in-out infinite;
 }
