@@ -1727,6 +1727,26 @@ nav.active .hamburger div:nth-child(3) {
     border-color: var(--primary-color);
 }
 
+/* Section trending badge (above headings) */
+.section-badge {
+    display: inline-block;
+    background: linear-gradient(135deg, var(--accent-color), var(--highlight-color));
+    color: #fff;
+    font-size: clamp(12px, 2vw, 14px);
+    font-weight: 700;
+    letter-spacing: 0.5px;
+    padding: 6px 18px;
+    border-radius: 50px;
+    margin-bottom: 14px;
+    box-shadow: 0 4px 12px rgba(255, 122, 61, 0.35);
+    animation: badgePulse 2.5s ease-in-out infinite;
+}
+
+@keyframes badgePulse {
+    0%, 100% { transform: scale(1); }
+    50% { transform: scale(1.05); }
+}
+
 .trending-badge {
     position: absolute;
     top: 12px;
