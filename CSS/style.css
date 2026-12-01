@@ -1910,9 +1910,30 @@ nav.active .hamburger div:nth-child(3) {
 
 /* Buy Now / More Info Button */
 .btn-buy-now {
-    background: linear-gradient(135deg, var(--accent-color), #ffb347);
+    background: linear-gradient(135deg, #ff6a3d, #ff9a3c, #ffb347);
+    background-size: 200% auto;
     color: #fff;
-    box-shadow: var(--shadow-sm);
+    box-shadow: 0 4px 14px rgba(255, 106, 61, 0.45);
+    text-transform: uppercase;
+    letter-spacing: 0.8px;
+    font-weight: 700;
+    animation: btnGlowShift 3s ease-in-out infinite;
+}
+
+.btn-buy-now::after {
+    content: '\2192';
+    margin-left: 8px;
+    display: inline-block;
+    transition: transform var(--transition-normal);
+}
+
+.btn-buy-now:hover::after {
+    transform: translateX(4px);
+}
+
+@keyframes btnGlowShift {
+    0%, 100% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
 }
 
 .btn-buy-now::before {
@@ -1934,8 +1955,8 @@ nav.active .hamburger div:nth-child(3) {
 }
 
 .btn-buy-now:hover {
-    transform: translateY(-2px);
-    box-shadow: var(--shadow-md);
+    transform: translateY(-3px) scale(1.03);
+    box-shadow: 0 8px 22px rgba(255, 106, 61, 0.6);
 }
 
 .action-buttons button:active,
