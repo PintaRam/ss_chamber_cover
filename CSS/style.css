@@ -1733,6 +1733,11 @@ nav.active .hamburger div:nth-child(3) {
     top: 0;
     z-index: 1200;
     width: 100%;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
     background: linear-gradient(90deg, var(--secondary-color), var(--primary-color), var(--accent-color));
     background-size: 200% 100%;
     animation: dealBannerShift 6s ease infinite;
@@ -1743,6 +1748,28 @@ nav.active .hamburger div:nth-child(3) {
     font-weight: 700;
     letter-spacing: 0.3px;
     box-shadow: 0 2px 10px rgba(0, 0, 0, 0.25);
+}
+
+.deal-call-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    background: var(--highlight-color, #F5B400);
+    color: #1B2A4A;
+    font-weight: 800;
+    font-size: clamp(12px, 2.2vw, 14px);
+    padding: 5px 16px;
+    border-radius: 50px;
+    text-decoration: none;
+    white-space: nowrap;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.3);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.deal-call-btn:hover {
+    transform: scale(1.06);
+    box-shadow: 0 5px 14px rgba(0, 0, 0, 0.4);
+    color: #1B2A4A;
 }
 
 @keyframes dealBannerShift {
