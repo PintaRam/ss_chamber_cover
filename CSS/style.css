@@ -1727,6 +1727,41 @@ nav.active .hamburger div:nth-child(3) {
     border-color: var(--primary-color);
 }
 
+/* Top Deal Timer Banner */
+.deal-timer-banner {
+    position: sticky;
+    top: 0;
+    z-index: 1200;
+    width: 100%;
+    background: linear-gradient(90deg, var(--secondary-color), var(--primary-color), var(--accent-color));
+    background-size: 200% 100%;
+    animation: dealBannerShift 6s ease infinite;
+    color: #fff;
+    text-align: center;
+    padding: 9px 12px;
+    font-size: clamp(12px, 2.3vw, 15px);
+    font-weight: 700;
+    letter-spacing: 0.3px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.25);
+}
+
+@keyframes dealBannerShift {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+}
+
+.deal-timer-text #dealTimerClock {
+    display: inline-block;
+    background: rgba(255, 255, 255, 0.18);
+    padding: 2px 10px;
+    border-radius: 6px;
+    font-family: monospace;
+    font-size: 1.05em;
+    letter-spacing: 1px;
+    color: var(--highlight-color, #F5B400);
+}
+
 /* Section trending badge (above headings) */
 .section-badge {
     display: inline-block;

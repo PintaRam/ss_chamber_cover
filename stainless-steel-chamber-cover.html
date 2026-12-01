@@ -238,6 +238,38 @@
 
 </head>
 <body>
+    <!-- Top Deal Timer Banner -->
+    <div class="deal-timer-banner" id="dealTimerBanner">
+        <span class="deal-timer-text">🔥 Call Now & Get the <strong>Best Deal</strong> – Offer Valid for <span id="dealTimerClock">12:00:00</span></span>
+    </div>
+    <script>
+    (function () {
+        var KEY = 'dealOfferDeadline';
+        var DURATION = 12 * 60 * 60 * 1000; // 12 hours
+        var deadline = parseInt(localStorage.getItem(KEY), 10);
+        if (!deadline || isNaN(deadline) || deadline <= Date.now()) {
+            deadline = Date.now() + DURATION;
+            localStorage.setItem(KEY, deadline.toString());
+        }
+        function pad(n) { return n < 10 ? '0' + n : '' + n; }
+        function tick() {
+            var el = document.getElementById('dealTimerClock');
+            if (!el) return;
+            var diff = deadline - Date.now();
+            if (diff <= 0) {
+                deadline = Date.now() + DURATION;
+                localStorage.setItem(KEY, deadline.toString());
+                diff = DURATION;
+            }
+            var h = Math.floor(diff / 3600000);
+            var m = Math.floor((diff % 3600000) / 60000);
+            var s = Math.floor((diff % 60000) / 1000);
+            el.textContent = pad(h) + ':' + pad(m) + ':' + pad(s);
+        }
+        tick();
+        setInterval(tick, 1000);
+    })();
+    </script>
         <header>
             <nav>
                 <!-- Logo -->
